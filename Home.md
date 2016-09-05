@@ -1,4 +1,4 @@
-skylin wiki:
+Skylin wiki
 
 [Quick Setup](/wilhelm-vh/skylin/wiki/quick_setup)
 
