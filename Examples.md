@@ -1,7 +1,5 @@
-Example 1 - Application Home and hot redeployment.
+Example 1 - Purchase Order Management System.
 
-Example 2 - Purchase Order Management System.
+Example 2 - Terms and condition manager.
 
-Example 3 - Terms and condition manager.
-
-Example 4 - Multi client shared system security manager.
+Example 3 - Security manager.
