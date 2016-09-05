@@ -1,7 +1,7 @@
-Welcome to the skylin wiki!
+skylin wiki:
 
-[Quick Setup](/wilhelm-vh/skylin/wiki/quick_setup);
+[Quick Setup](/wilhelm-vh/skylin/wiki/quick_setup)
 
 [Tutorials](/wilhelm-vh/skylin/wiki/tutorials)
 
-[Examples](/wilhelm-vh/skylin/wiki/examples);
+[Examples](/wilhelm-vh/skylin/wiki/examples)
