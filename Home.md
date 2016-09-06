@@ -4,4 +4,4 @@ Skylin wiki
 
 [Tutorials](/wilhelm-vh/skylin/wiki/Tutorials)
 
-[Examples](/wilhelm-vh/skylin/wiki/Examples)
+[Examples](/wilhelm-vh/skylin/wiki/Exampless/k)
